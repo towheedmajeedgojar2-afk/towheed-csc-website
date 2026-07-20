@@ -1,0 +1,6 @@
+{
+  "name": "Towheed CSC Digital Services",
+  "description": "Bilingual CSC Digital Services Portal and Android App for Jammu & Kashmir, offering Revenue, Health, Agriculture, and Banking services with a secure Document Center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
